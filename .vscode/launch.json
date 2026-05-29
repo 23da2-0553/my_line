@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MY.LINE (Web - No CORS)",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--web-browser-flag",
+                "--disable-web-security"
+            ]
+        },
+        {
+            "name": "MY.LINE (Mobile/Desktop)",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
